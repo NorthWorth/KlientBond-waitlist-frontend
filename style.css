@@ -1,3 +1,4 @@
+
 /* =========================================================
    RESET
 ========================================================= */
@@ -50,9 +51,9 @@ a {
 ========================================================= */
 
 :root {
-  --purple: #5b2cff;
-  --purple-dark: #4520d7;
-  --purple-soft: #f3efff;
+  --purple: #39228A;
+  --purple-dark: #291765;
+  --purple-soft: #F0EDFA;
 
   --blue: #1745d1;
   --dark: #0b1020;
@@ -204,7 +205,7 @@ a {
   background:
     radial-gradient(
       circle at 50% 0%,
-      rgba(91, 44, 255, 0.09),
+      rgba(57, 34, 138, 0.09),
       transparent 38%
     ),
     #ffffff;
@@ -239,7 +240,7 @@ a {
   height: 7px;
   border-radius: 50%;
   background: var(--purple);
-  box-shadow: 0 0 0 4px rgba(91, 44, 255, 0.1);
+  box-shadow: 0 0 0 4px rgba(57, 34, 138, 0.1);
 }
 
 .hero h1 {
@@ -587,7 +588,7 @@ a {
   background:
     radial-gradient(
       circle at 85% 10%,
-      rgba(91, 44, 255, 0.16),
+      rgba(57, 34, 138, 0.16),
       transparent 35%
     ),
     #11162a;
@@ -765,7 +766,7 @@ a {
 
   border-radius: 50%;
 
-  background: rgba(91, 44, 255, 0.25);
+  background: rgba(57, 34, 138, 0.25);
 
   filter: blur(80px);
 
